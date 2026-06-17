@@ -1,4 +1,4 @@
-# Vault OTP / Otap Vault
+# Otap Vault
 
 This workspace contains a browser extension project for a local TOTP authenticator. It includes an unpacked Chrome/Edge extension that stores two-factor authentication codes locally and supports scanning QR codes with the camera.
 
