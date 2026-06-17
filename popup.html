@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand"><span class="dot"></span> Otap Vault</div>
+    <div class="topbar-actions">
+      <button class="btn icon" id="manualBtn" title="Enter a key manually">＋</button>
+      <button class="btn primary" id="scanBtn">Scan</button>
+    </div>
+  </div>
+
+  <div id="list" class="list"></div>
+
+  <div id="empty" class="empty" hidden>
+    <h2>No codes yet</h2>
+    <p>Scan a QR code with your camera, or add a setup key by hand.</p>
+    <button class="btn primary" id="emptyScanBtn">Scan a QR code</button>
+  </div>
+
+  <!-- manual entry -->
+  <div id="panel" class="panel">
+    <div class="row">
+      <div>
+        <label for="issuer">Service</label>
+        <input id="issuer" type="text" placeholder="GitHub" autocomplete="off" />
+      </div>
+      <div>
+        <label for="name">Account</label>
+        <input id="name" type="text" placeholder="you@email.com" autocomplete="off" />
+      </div>
+    </div>
+    <label for="secret">Setup key (base32) or otpauth:// URI</label>
+    <input id="secret" type="text" placeholder="JBSWY3DPEHPK3PXP" autocomplete="off" spellcheck="false" />
+    <div class="field-error" id="error"></div>
+    <div class="panel-actions">
+      <button class="btn" id="cancelBtn">Cancel</button>
+      <button class="btn primary" id="saveBtn">Add code</button>
+    </div>
+  </div>
+
+  <script src="totp.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

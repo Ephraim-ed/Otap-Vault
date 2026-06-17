@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Scan a code — Otap Vault</title>
+  <link rel="stylesheet" href="scanner.css" />
+</head>
+<body>
+  <div class="brand"><span class="dot"></span> Otap Vault</div>
+  <p class="sub">Point your camera at a two-factor QR code.</p>
+
+  <div class="viewport">
+    <video id="video" playsinline muted></video>
+    <div class="reticle"></div>
+    <div class="scanline" id="scanline"></div>
+  </div>
+
+  <canvas id="canvas" hidden></canvas>
+
+  <div class="status" id="status">Starting camera…</div>
+
+  <div class="toast" id="toast">
+    <strong id="toastTitle"></strong>
+    <span id="toastSub"></span>
+  </div>
+
+  <div class="actions">
+    <button class="btn" id="cameraSelect" hidden>Switch camera</button>
+    <button class="btn" id="doneBtn">Done</button>
+  </div>
+
+  <p class="hint">
+    No camera handy? <label class="filelabel" for="file">Upload a screenshot of the QR code</label> instead.
+    <input type="file" id="file" accept="image/*" />
+  </p>
+
+  <script src="lib/jsQR.js"></script>
+  <script src="totp.js"></script>
+  <script src="scanner.js"></script>
+</body>
+</html>

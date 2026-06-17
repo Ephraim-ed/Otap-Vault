@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Otap Vault",
+  "version": "1.0.0",
+  "description": "Store your two-factor codes locally and scan QR codes with your camera. TOTP authenticator.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Otap Vault"
+  },
+  "permissions": ["storage"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
